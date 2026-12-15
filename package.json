@@ -1,0 +1,8 @@
+{
+  "name": "kurdfx-backend",
+  "version": "2.0.0",
+  "description": "KURDFX signal backend: receives TradingView webhooks, serves GET /api/signal",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
